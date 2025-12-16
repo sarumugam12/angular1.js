@@ -1,0 +1,6 @@
+<app-header></app-header>
+
+<div style="display:flex;">
+  <app-sidebar (urlChange)="updateUrl($event)"></app-sidebar>
+  <app-maincontent [url]="selectedUrl"></app-maincontent>
+</div>
